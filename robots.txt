@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://larseggimann.github.io/sitemap.xml

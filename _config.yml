@@ -27,6 +27,7 @@ author:
   name             : "Lars Eggimann"
   pronouns         : # example: "she/her"  
   bio              : "PhD student at the University of Bern, Laboratory for High Energy Physics"
+  job_title        : "PhD student in Experimental Physics"
   location         : "Bern, Switzerland"
   employer         : "University of Bern"
   uri              : # URL
@@ -152,9 +153,15 @@ og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : "Lars Eggimann"
+  links:
+    - "https://scholar.google.com/citations?user=fdsm2s8AAAAJ&hl=en"
+    - "https://inspirehep.net/authors/3070417"
+    - "https://orcid.org/0009-0006-3460-2095"
+    - "https://www.researchgate.net/profile/Lars-Eggimann"
+    - "https://github.com/LarsEggimann"
+    - "https://www.linkedin.com/in/lars-eggimann-989189218"
 
 
 # Analytics

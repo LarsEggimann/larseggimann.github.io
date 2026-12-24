@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "What I Do"
+seo_title: "Lars Eggimann | Experimental Nuclear and Particle Physics"
 author_profile: true
 redirect_from:
   - /about/
