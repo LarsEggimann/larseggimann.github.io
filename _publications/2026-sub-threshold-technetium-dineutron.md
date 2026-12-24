@@ -1,7 +1,7 @@
 ---
 title: "Sub-Threshold 99mTc Production Suggests Possible Bound Dineutron State"
 collection: publications
-category: manuscripts
+category: preprints
 permalink: /publication/2026-sub-threshold-technetium-dineutron
 excerpt: "Sub-threshold cross-section measurements suggest a possible bound dineutron state."
 date: 2026-12-01

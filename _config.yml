@@ -86,8 +86,12 @@ author:
 publication_category:
   books:
     title: 'Books'
+  first_author:
+    title: 'First Author Journal Articles'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'Journal Articles'
+  preprints:
+    title: 'Preprints'    
   conferences:
     title: 'Conference Papers'
 
