@@ -8,4 +8,4 @@ location: "Kraków, Poland"
 talk_url: "https://indico.koza.if.uj.edu.pl/event/21/"
 ---
 
-A presentation on sub-threshold \(^{99m}\mathrm{Tc}\) production and its interpretation in terms of possible bound-dineutron formation.
+A presentation on sub-threshold $$^{99m}\mathrm{Tc}$$ production and its interpretation in terms of possible bound-dineutron formation.
