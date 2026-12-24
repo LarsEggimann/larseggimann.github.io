@@ -2,7 +2,6 @@
 title: "Sub-Threshold 99mTc Production and Possible Bound Dineutron Formation"
 collection: talks
 type: "Conference talk"
-permalink: /talks/2026-07-05-jagiellonian-symposium-dineutron
 venue: "6th Jagiellonian Symposium on Advances in Particle Physics and Medicine"
 date: 2026-07-05
 location: "Kraków, Poland"

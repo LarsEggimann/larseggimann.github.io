@@ -7,4 +7,4 @@ redirect_from:
   - /about.html
 ---
 
-I’m a PhD candidate at the Laboratory for High Energy Physics at the University of Bern. My research focuses on medical applications of particle physics.
+I am a PhD student in Experimental Physics at the University of Bern, working at the Laboratory for High Energy Physics (LHEP). My research focuses on experimental nuclear and particle physics, particularly nuclear reaction cross-section measurements and the investigation of a possible bound dineutron state through sub-threshold reaction studies. I also work on particle accelerator applications, developing beam instrumentation and methods for beam characterization, including scintillator-based beam profile monitors and time-of-flight measurements using pick-up coils to determine charged particle beam energies. In addition, I work on applications of particle accelerators in medicine, including radionuclide production, proton therapy and radiobiological research.
