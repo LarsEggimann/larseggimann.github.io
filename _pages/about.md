@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Lars Eggimann"
+title: "What I Do"
 author_profile: true
 redirect_from:
   - /about/

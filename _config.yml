@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "de-CH"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "dirt" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Lars Eggimann"
 title_separator          : "-"
 name                     : &name "Lars Eggimann"
