@@ -1,0 +1,14 @@
+{% assign publication_url = post.paperurl | default: post.url %}
+<a class="publication-card" href="{{ publication_url }}" target="_blank" rel="noopener noreferrer">
+  <article class="publication-card__content" itemscope itemtype="https://schema.org/ScholarlyArticle">
+    <h2 class="publication-card__title" itemprop="headline">{{ post.title | markdownify | remove: "<p>" | remove: "</p>" }}</h2>
+    <p class="publication-card__meta">
+      {% if post.venue %}<span itemprop="publisher">{{ post.venue }}</span>{% endif %}
+      {% if post.venue and post.date %}<span aria-hidden="true"> · </span>{% endif %}
+      {% if post.date %}<time itemprop="datePublished" datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%Y" }}</time>{% endif %}
+    </p>
+    {% if post.excerpt %}
+      <p class="publication-card__excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: "<p>" | remove: "</p>" }}</p>
+    {% endif %}
+  </article>
+</a>
